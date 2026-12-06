@@ -71,4 +71,4 @@ Edit `config/config.yaml` to switch between simulation and hardware modes, and a
 
 ## License
 
-MIT License
+Apache License 2.0
